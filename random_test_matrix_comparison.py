@@ -1,15 +1,3 @@
-"""
-Compare the four Section-5.6 random matrices along the original rank sweeps.
-
-The tensor, rank configurations, repetition count, and random seed follow
-``low_rucker_rank_sweep.py``. Only the randomized test matrix is changed:
-Gaussian, Uniform, KR-Gaussian, and KR-Uniform.
-
-The comparison uses forced-rSVD so every requested matrix type is used in
-every randomized SVD step. Results are written to a separate directory; the
-original rank-sweep data and figures are not overwritten.
-"""
-
 from __future__ import annotations
 
 import argparse
