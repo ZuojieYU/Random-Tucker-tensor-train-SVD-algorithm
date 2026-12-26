@@ -1,9 +1,3 @@
-"""Compare four deterministic/randomized Tucker--TT stage combinations.
-
-The experiment uses the smooth order-five Tensor A/B examples, fixed Tucker
-and TT ranks, and randomized SVD parameters (p, q)=(5,0).
-"""
-
 from __future__ import annotations
 
 import argparse
