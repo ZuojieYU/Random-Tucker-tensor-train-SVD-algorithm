@@ -1,10 +1,4 @@
-"""Shared runner for one Example 3 smooth tensor at a time.
 
-The actual entry points are run_example3_tensor_c.py and
-run_example3_tensor_d.py.  Keeping the runners separate makes a failed
-Tensor C experiment independent from Tensor D and keeps each output folder
-small and easy to inspect.
-"""
 from __future__ import annotations
 
 import csv
