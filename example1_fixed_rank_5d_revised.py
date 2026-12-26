@@ -45,12 +45,6 @@ from randomized_tensor_decompositions import (
 # ============================================================
 
 def fixed_ranks_for_size(k, N, M, tucker_rank, tt_rank):
-    """
-    为当前张量规模生成固定的 Tucker 秩和 TT 秩。
-
-    不做任何自适应调整，直接使用用户给定的值，
-    并做基本的合法性检查（不超过物理维度）。
-    """
 
     dims = (N,) * k + (M,)
     d = len(dims)
