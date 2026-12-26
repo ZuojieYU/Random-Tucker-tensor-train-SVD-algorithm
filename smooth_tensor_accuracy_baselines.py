@@ -1,8 +1,4 @@
-"""Accuracy-matched baselines for smooth-tensor experiments.
 
-Compare T3 with TT-family and Tucker-family methods across tensor orders,
-mode sizes, and target ranks.
-"""
 
 from __future__ import annotations
 
