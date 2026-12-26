@@ -1,10 +1,3 @@
-"""Numerical sensitivity study for Dense T3-rSVD fallback thresholds.
-
-The experiment independently varies the sketch-size, target-rank, and
-small-matrix criteria and records runtime, approximation error, and fallback
-frequency for the fifth-order random tensor.
-"""
-
 from __future__ import annotations
 
 import argparse
