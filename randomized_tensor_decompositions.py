@@ -1,20 +1,3 @@
-"""Randomized TT/Tucker decompositions for target-rank comparisons.
-
-This module is intentionally independent from the existing T3-SVD code.  It
-implements the four target-rank algorithms used in the comparison script:
-
-* randomized TT-SVD (right-to-left TT-SVD with randomized SVD at each split),
-* randomized truncated HOSVD (R-HOSVD),
-* randomized sequentially truncated HOSVD (R-STHOSVD), and
-* randomized projection HOOI (RP-HOOI).
-
-All routines return factors/core objects and a reconstruction helper is
-provided for each representation.  The numerical kernel is the corrected
-``randomized_svd`` from ``dense_t3svd_fixed.py``.  Callers can disable its
-fallbacks with ``fallback_rank_ratio=None`` and ``small_matrix_size=0`` when a
-strictly randomized comparison is required.
-"""
-
 from __future__ import annotations
 
 import sys
