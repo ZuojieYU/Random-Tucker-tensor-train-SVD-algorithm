@@ -1,18 +1,4 @@
-"""
-Example 3: five-order random/symmetrized tensor experiment.
 
-This script follows the tensor definition in the manuscript:
-
-    A in R^(I x I x I x I x J),
-    A has iid N(0,1) entries,
-    the first four modes are symmetrized, and
-    each mode is weighted by the diagonal sequence i^(-2).
-
-The script compares deterministic T3-SVD, hybrid T3-rSVD, and
-forced T3-rSVD for two parameter settings.  It reports repeated-runtime statistics, relative
-Frobenius error, optional five-order forward error, speedup, and
-the fraction of randomized SVD steps.
-"""
 from __future__ import annotations
 
 import csv
