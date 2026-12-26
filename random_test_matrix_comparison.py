@@ -23,7 +23,7 @@ if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
 from dense_t3svd_fixed import dense_t3svd_randomized
-from low_rucker_rank_sweep import (
+from low_tucker_rank_sweep_revised import (
     construct_tucker_tensor,
     make_tt_sweep_configs,
     make_tucker_sweep_configs,
